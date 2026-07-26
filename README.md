@@ -1,6 +1,6 @@
 # Travel Assistant
 
-一个基于 FastAPI、LangGraph 和 LangChain 的旅行助手示例项目，提供航班、酒店、租车、景点和政策问答能力，并带有可直接访问的本地 Web 页面。
+一个基于 FastAPI、LangGraph 和 LangChain 的旅行助手项目，提供航班、酒店、租车、景点和政策问答能力，并带有可直接访问的本地 Web 页面。
 
 ## 功能概览
 
